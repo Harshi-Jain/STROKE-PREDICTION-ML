@@ -91,4 +91,4 @@ jupyter
 **Harshi Jain**
 - 📧 harshijain71@gmail.com
 - 🎓 B.Tech CSE – COER University (2024–2028)
-- 🔗 [LinkedIn](https://linkedin.com/in/HarshiJain) | [GitHub](https://github.com/HarshiJain)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/harshi-jain-85274033a) | [GitHub](https://github.com/Harshi-Jain)
